@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "voxelSize": 0.08,
+  "assets": {
+    "oak_tree": {
+      "file": "/assets/models/oak_tree.glb",
+      "voxels": 223,
+      "rawTriangles": 2676,
+      "triangles": 244,
+      "bytes": 20160
+    },
+    "pine_tree": {
+      "file": "/assets/models/pine_tree.glb",
+      "voxels": 141,
+      "rawTriangles": 1692,
+      "triangles": 148,
+      "bytes": 12676
+    },
+    "scaffolding": {
+      "file": "/assets/models/scaffolding.glb",
+      "voxels": 332,
+      "rawTriangles": 3984,
+      "triangles": 1132,
+      "bytes": 89436
+    },
+    "starter_cottage": {
+      "file": "/assets/models/starter_cottage.glb",
+      "voxels": 1406,
+      "rawTriangles": 16872,
+      "triangles": 264,
+      "bytes": 21736
+    },
+    "tower_base": {
+      "file": "/assets/models/tower_base.glb",
+      "voxels": 1260,
+      "rawTriangles": 15120,
+      "triangles": 222,
+      "bytes": 18448
+    },
+    "tower_mid": {
+      "file": "/assets/models/tower_mid.glb",
+      "voxels": 890,
+      "rawTriangles": 10680,
+      "triangles": 230,
+      "bytes": 19076
+    },
+    "tower_roof": {
+      "file": "/assets/models/tower_roof.glb",
+      "voxels": 374,
+      "rawTriangles": 4488,
+      "triangles": 234,
+      "bytes": 19388
+    },
+    "tower_top": {
+      "file": "/assets/models/tower_top.glb",
+      "voxels": 812,
+      "rawTriangles": 9744,
+      "triangles": 572,
+      "bytes": 45756
+    },
+    "voxel_knight": {
+      "file": "/assets/models/voxel_knight.glb",
+      "voxels": 116,
+      "rawTriangles": 1392,
+      "triangles": 142,
+      "bytes": 12212
+    }
+  }
+}
